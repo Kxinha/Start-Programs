@@ -1,13 +1,9 @@
 ## Start Programs 🖋️
 
-Esse é meu primeiro site que aprendi a fazer com a finalização do curso da Udemy HTML 5 e CSS 3.
-Principal objetivo deste site é mostrar minhas habilidades e utilizar como central dos principais programas que utilizamos no dia-a-dia no Windows.
+> **Archived:** my first website, kept for history.
 
-Visite o meu site [Start Programs](https://gabrielmf1998.github.io/Start-Programs/).
+Built after finishing a Udemy HTML5 & CSS3 course. It works as a hub of download links for programs commonly used on Windows.
 
 ## CSS 3 ❤️
 
-Utilizando style.css para tema dark com toogle simples com script.js
-Ficou bonito e fluido com destaque nos botões e bordas suavez.
-
-
+`style.css` provides a dark theme with a simple toggle in `script.js`, with highlighted buttons and smooth borders.
